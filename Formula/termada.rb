@@ -1,28 +1,28 @@
 class Termada < Formula
   desc "Run, review and control coding agents across machines"
   homepage "https://termada.dev"
-  version "0.1.0"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/termada/termada/releases/download/v0.1.0/termada-aarch64-apple-darwin.tar.gz"
-      sha256 "ed55e254039b899b4cc0631ecd66e41e319555082cb9ff16a38466bfa6c8c0d3"
+      url "https://github.com/termada/termada/releases/download/v0.2.0/termada-aarch64-apple-darwin.tar.gz"
+      sha256 "6dcb1351722c364e67d8e7fcb3d68994a6f429576b7b9ccef3f40ecbb37f52ee"
     end
     on_intel do
-      url "https://github.com/termada/termada/releases/download/v0.1.0/termada-x86_64-apple-darwin.tar.gz"
-      sha256 "55d9d2fee426fa7e9ea7d3c75b6eff6497c21db433f80d72cfc4d43e50766a05"
+      url "https://github.com/termada/termada/releases/download/v0.2.0/termada-x86_64-apple-darwin.tar.gz"
+      sha256 "80e8d84f069e79db266a77fecd63d95dbd9e6bd3a42e9dd52e5cefde1ebaa9a9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/termada/termada/releases/download/v0.1.0/termada-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "40fc8f157b705b5d5a574d37089a6798a38071e71c18f1d17514cb0d8809c1e5"
+      url "https://github.com/termada/termada/releases/download/v0.2.0/termada-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9757aaf3a9118e2d0d0b7e6fa6ffad142c6dd92dde549a09b1fb84e40d22cf3f"
     end
     on_intel do
-      url "https://github.com/termada/termada/releases/download/v0.1.0/termada-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "633afbe817aca0d839106baa5fddd3789003ff744c7009bbe0271eb34b33d6ca"
+      url "https://github.com/termada/termada/releases/download/v0.2.0/termada-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "d413b1bdc4b64259144eabffe460b12939a4f0aaae87e9cdf3fc7b87255c640b"
     end
   end
 
